@@ -1,9 +1,3 @@
-# X.Otic Works
-
-<p align="center">
-  <strong>Born from curiosity, built through experimentation.</strong>
-</p>
-
 <p align="center">
   Independent Software Development · Linux · C++ · Qt6
 </p>
